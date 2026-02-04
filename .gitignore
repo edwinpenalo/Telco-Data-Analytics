@@ -1,0 +1,67 @@
+# ===== ARCHIVOS DE DATOS =====
+*.csv
+*.xlsx
+*.xls
+
+
+# ===== ARCHIVOS DE POWER BI =====
+
+#*.pbix
+#*.pbit
+#*.pbix.bak
+
+# ===== ARCHIVOS DE PYTHON =====
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+env/
+.venv/
+
+# ===== ARCHIVOS DE JUPYTER =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===== DOCUMENTACIÓN (OPCIONAL) =====
+*.Guia_Visualizaciones_PowerBI.md
+
+# ===== ARCHIVOS DEL SISTEMA =====
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# ===== IDE Y EDITORES =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== ARCHIVOS TEMPORALES =====
+*.bak
+*.swp
+.temp/
+temp/
+
+# ===== CREDENCIALES Y SECRETOS =====
+.env
+.env.local
+secrets.json
+config.json
+credentials.json
+
+# ===== NODE (si usas herramientas JS) =====
+node_modules/
+npm-debug.log
+package-lock.json
+
+# ===== ARCHIVOS GRANDES =====
+*.iso
+*.zip
+*.rar
